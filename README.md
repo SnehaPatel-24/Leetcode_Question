@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0032-longest-valid-parentheses) |
 | [0118-pascals-triangle](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0118-pascals-triangle) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0010-regular-expression-matching) |
 | [0020-valid-parentheses](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
@@ -252,4 +254,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Recursion
+|  |
+| ------- |
+| [0010-regular-expression-matching](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0010-regular-expression-matching) |
 <!---LeetCode Topics End-->
