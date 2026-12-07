@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0485-max-consecutive-ones) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1202-smallest-string-with-swaps](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/1202-smallest-string-with-swaps) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0171-excel-sheet-column-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/1201-ugly-number-iii) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## String
 |  |
