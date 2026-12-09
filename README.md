@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0219-contains-duplicate-ii](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0238-product-of-array-except-self) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0485-max-consecutive-ones) |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0219-contains-duplicate-ii](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0389-find-the-difference) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0653-two-sum-iv-input-is-a-bst) |
@@ -175,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0219-contains-duplicate-ii](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0219-contains-duplicate-ii) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 ## Prefix Sum
 |  |
