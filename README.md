@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0036-valid-sudoku) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0119-pascals-triangle-ii) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0036-valid-sudoku) |
 | [0219-contains-duplicate-ii](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0389-find-the-difference) |
@@ -228,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0036-valid-sudoku) |
 | [3665-twisted-mirror-path-count](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Combinatorics
