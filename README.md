@@ -281,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0010-regular-expression-matching) |
+| [0024-swap-nodes-in-pairs](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0024-swap-nodes-in-pairs) |
 ## Simulation
 |  |
 | ------- |
@@ -290,4 +291,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Linked List
+|  |
+| ------- |
+| [0024-swap-nodes-in-pairs](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0024-swap-nodes-in-pairs) |
 <!---LeetCode Topics End-->
