@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0102-binary-tree-level-order-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0113-path-sum-ii](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0113-path-sum-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0102-binary-tree-level-order-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0113-path-sum-ii](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0113-path-sum-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -62,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0113-path-sum-ii](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0113-path-sum-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -220,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0022-generate-parentheses) |
+| [0113-path-sum-ii](https://github.com/SnehaPatel-24/Leetcode_Question/tree/master/0113-path-sum-ii) |
 ## Greedy
 |  |
 | ------- |
